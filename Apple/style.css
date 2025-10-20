@@ -1,0 +1,168 @@
+* {
+    margin: 0%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   background-color: rgb(16, 13, 13);
+
+}
+
+.navbar {
+    background-color: rgb(27, 22, 22);
+    height: 40px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    color: azure;
+    justify-content: space-evenly;
+    font-size: small;
+}
+
+.applelogo {
+    color: azure;
+
+}
+
+.nav-con {
+    display: flex;
+    gap: 25px;
+}
+
+.hero-sec {
+    background-color: rgb(16, 13, 13);
+    justify-items: center;
+
+}
+
+.hero-img {
+    width: 50%;
+    height: 700px;
+    background-image: url(source/apple.png);
+    background-size: cover;
+    display: flex;
+    
+
+
+}
+
+.hero-p {
+    height: 400;
+    width: 60%;
+    color: #89898b;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+}
+
+
+
+
+.button-sec {
+    color: rgb(234, 243, 243);
+    height: 100px;
+    width: 100%;
+    margin-top: 30px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+
+
+}
+
+button {
+    background-color: rgb(16, 13, 13);
+    ;
+    color: white;
+    font-size: small;
+    height: 70px;
+    width: 200px;
+    border-radius: 35px;
+    border-color: white;
+    margin-left: 5px;
+    margin-right: 5px;
+
+}
+
+button:hover {
+    color: black;
+    background-color: white;
+}
+
+.iphone17{
+    justify-items: center;
+    height: 150px;
+    width: 550px;
+
+}
+
+
+
+.phonepic {
+    background-image: url(source/iphone_17_pro_logo__e4njmz5zbwuq_large_2x.png);
+    height: 150px;
+    width: 550px;
+    background-size: cover;
+    margin-top: 100px;
+ 
+
+}
+
+.p-17{
+    color: #89898b;
+    font-size: 1.5rem;
+    margin-top: 20px;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+}
+
+.p-17-2{
+     color: #89898b;
+     margin-top: 20px;
+     background-color: ;
+
+}
+
+.phone-pic-2{
+    height: 500px;
+    width: 250px;
+    justify-items: center;
+    background-color:rgb(16, 13, 13) ;
+    
+}
+
+.pic-2{
+    
+    background-image: url(source/images.jpg);
+    height: 150px;
+    width: 100%;
+
+    
+}
+
+.footer-para{
+    justify-content: center;
+    align-items: center;
+    padding-left: 200px;
+    padding-right: 200px;
+    margin-top: 650px;
+}
+
+.footer-1{
+   color: #89898b   ;
+   font-size:small;
+   font-family: Arial, Helvetica, sans-serif;
+   letter-spacing: 2px;
+   word-spacing: 2%;
+
+}
+
+.last-links{
+    word-spacing: 5px;
+    letter-spacing: 2px;
+    color: #89898b;
+}
+
+.last{
+    font-size: 2rem;
+    color: #a7a7ac;
+}
+
